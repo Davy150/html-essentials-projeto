@@ -1,0 +1,64 @@
+body {
+
+background-color: rgb(223, 220, 255);
+}
+hr{
+  height: 20px;
+background-color: rgb(148, 176, 209);
+}
+
+
+.roma {
+  width: 1000px;
+
+  background-color: lightblue;
+  border: 2px solid rgb(95, 131, 165);
+  padding: 10px;
+  margin: 40px;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 20px;
+}
+img{
+  border-radius: 30px;
+}
+
+.vegas {
+  width: 1000px;
+  background-color: lightblue;
+  border: 2px solid rgb(95, 131, 165);
+  padding: 10px;
+  margin: 40px;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 20px;
+}
+.paris {
+  width: 1000px;
+  background-color: lightblue;
+  border: 2px solid rgb(95, 131, 165);
+  padding: 10px;
+  margin: 40px;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 20px;
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  list-style: none;
+  margin-bottom: 40px;
+}
+
+nav a {
+  color: #d16914;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 30px;
+  margin-top: 40px;
+}
+
+nav a:hover {
+  color: rgb(255, 255, 255);
+}
